@@ -45,8 +45,8 @@ public class ProyectoSistemaGestionBiblioteca {
                                         try{
                                             System.out.print("Cuantos dias lleva de retraso? ");
                                             b.calcularMulta(sc.nextInt());
-                                            sc.nextLine(); // limpiar buffer
-                                            diasValidos = true; // solo se marca si no hay excepción
+                                            sc.nextLine(); 
+                                            diasValidos = true; 
                                         }catch(Exception e){
                                             System.out.println("Error: " + e.getMessage());
                                         }}while(!diasValidos);
@@ -73,8 +73,8 @@ public class ProyectoSistemaGestionBiblioteca {
                                         try{
                                             System.out.print("Cuantos dias lleva de retraso? ");
                                             r.calcularMulta(sc.nextInt());
-                                            sc.nextLine(); // limpiar buffer
-                                            diasValidos2 = true; // solo se marca si no hay excepción
+                                            sc.nextLine(); 
+                                            diasValidos2 = true; 
                                         }catch(Exception e){
                                             System.out.println("Error: " + e.getMessage());
                                         }}while(!diasValidos2);
@@ -103,8 +103,8 @@ public class ProyectoSistemaGestionBiblioteca {
                                         try{
                                             System.out.print("Cuantos dias lleva de retraso? ");
                                             t.calcularMulta(sc.nextInt());
-                                            sc.nextLine(); // limpiar buffer
-                                            diasValidos3 = true; // solo se marca si no hay excepción
+                                            sc.nextLine();
+                                            diasValidos3 = true;
                                         }catch(Exception e){
                                             System.out.println("Error: " + e.getMessage());
                                         }}while(!diasValidos3);
